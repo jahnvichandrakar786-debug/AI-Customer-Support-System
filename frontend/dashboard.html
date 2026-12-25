@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <h1>Customer Support Dashboard</h1>
+
+        <p>Welcome to AI Customer Support System</p>
+         <div class="ticket-form">
+
+    <h2>Create New Support Ticket</h2>
+
+    <form id="ticketForm">
+
+        <label>Ticket Title</label>
+        <input
+            type="text"
+            id="ticketTitle"
+            placeholder="Enter your problem"
+            required
+        >
+
+        <label>Description</label>
+        <textarea
+            id="ticketDescription"
+            placeholder="Describe your problem..."
+            required
+        ></textarea>
+
+        <button type="submit">Submit Ticket</button>
+
+    </form>
+
+    <p id="ticketMessage"></p>
+    </div>
+    <div class="my-tickets">
+
+    <h2>My Support Tickets</h2>
+
+    <button id="loadTicketsBtn">View My Tickets</button>
+
+    <div id="ticketsList"></div>
+     <div class="ai-response-section">
+
+    <h2>AI Support Assistant</h2>
+
+    <input
+        type="number"
+        id="aiTicketId"
+        placeholder="Enter Ticket ID"
+    >
+
+    <button id="generateAIButton">
+
+        Generate AI Response
+    </button>
+
+    <div id="aiResponse"></div>
+    <button id="classifyTicketButton">
+    Classify Ticket
+</button>
+
+<div id="classificationResult"></div>
+
+</div>
+
+</div>
+
+</div>
+        <button id="logoutBtn">Logout</button>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
